@@ -6,8 +6,8 @@ const Portofolio = () => {
       </div>
       <div className="flex justify-center">
         <div className="flex justify-center gap-5 ml-5 w-3/4 flex-wrap">
-          <a href="">
-            <img src="/images/portofolio/Register.png" alt="" width={400} className="rounded-lg" />
+          <a href="https://frond-end-vibetix.vercel.app/" target="_blank">
+            <img src="/images/portofolio/vibetix.png" alt="" width={400} className="rounded-lg" />
           </a>
           <a href="">
             <img src="/images/portofolio/rapor.png" alt="" width={400} className="rounded-lg" />
